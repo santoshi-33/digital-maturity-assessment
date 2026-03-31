@@ -1,0 +1,26 @@
+Supplier_ID,Supplier_Name,Country,ERP_System,PLM_Usage,Automation_Level,Data_Tracking,IoT_Adoption,RFID_Usage,Production_Capacity,Workforce_Size
+SUP-001,Shanta StitchWorks Ltd,Bangladesh,SAP,Yes,Medium,Semi-Digital,Yes,No,320000,5200
+SUP-002,Pacific Needlewear Co.,Vietnam,Oracle,Yes,High,Fully Digital,Yes,Yes,410000,4800
+SUP-003,Sundar Apparel Systems,India,Other,Yes,Medium,Semi-Digital,No,No,210000,3600
+SUP-004,Anatolia Garment Manufacturing,Turkey,SAP,Yes,High,Fully Digital,Yes,Yes,185000,2300
+SUP-005,Pearl Delta Stitching,China,SAP,Yes,High,Fully Digital,Yes,Yes,520000,6900
+SUP-006,Nusantara Knit & Sew,Indonesia,Oracle,No,Medium,Semi-Digital,Yes,No,260000,4100
+SUP-007,Mekong Apparel Partners,Cambodia,None,No,Low,Manual,No,No,120000,2800
+SUP-008,Lanka Precision Wear,Sri Lanka,SAP,Yes,Medium,Fully Digital,Yes,No,175000,2400
+SUP-009,Karachi Denim & Co.,Pakistan,Other,No,Low,Manual,No,No,140000,3300
+SUP-010,Atlas Fast Fashion Hub,Morocco,Oracle,Yes,Medium,Semi-Digital,Yes,Yes,160000,2100
+SUP-011,Porto Cut-Make-Trim,Portugal,SAP,Yes,High,Fully Digital,Yes,Yes,95000,980
+SUP-012,Danube Apparel Works,Romania,Oracle,Yes,Medium,Fully Digital,No,Yes,88000,1050
+SUP-013,Tunis Stitch & Finish,Tunisia,Other,No,Medium,Semi-Digital,No,No,110000,1600
+SUP-014,Nile Valley Apparel,Egypt,None,No,Low,Manual,No,No,130000,2600
+SUP-015,Sao Paulo Sportswear Unit,Brazil,Oracle,Yes,Medium,Semi-Digital,Yes,No,200000,2900
+SUP-016,Andes Knitwear Collective,Peru,Other,Yes,Low,Semi-Digital,No,No,90000,1500
+SUP-017,Central Highlands Apparel,Ethiopia,None,No,Low,Manual,No,No,100000,3000
+SUP-018,Saigon Smart Sewing,Vietnam,SAP,Yes,High,Fully Digital,Yes,Yes,360000,4200
+SUP-019,Ganga Basics Manufacturing,India,Oracle,No,Medium,Semi-Digital,Yes,No,240000,3900
+SUP-020,Jakarta Essentials Factory,Indonesia,Other,No,Medium,Manual,No,No,190000,3500
+SUP-021,Manila Quality Garments,Philippines,None,Yes,Low,Semi-Digital,No,No,150000,2700
+SUP-022,Mexico City Apparel Tech,Mexico,SAP,Yes,Medium,Fully Digital,Yes,Yes,170000,2200
+SUP-023,Guatemala Knit Solutions,Guatemala,Other,No,Low,Semi-Digital,No,No,125000,2000
+SUP-024,Thames Sourcing & Stitching,United Kingdom,Oracle,Yes,High,Fully Digital,Yes,Yes,60000,650
+SUP-025,Cape Town Apparel Studio,South Africa,None,No,Medium,Semi-Digital,Yes,No,105000,1450
